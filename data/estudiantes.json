@@ -1,0 +1,100 @@
+[
+    {
+        "nombre": "Juan P\u00e9rez",
+        "identidad": "0801-1990-00001",
+        "codigo": "1001",
+        "edad": 20,
+        "aprobado": 1
+    },
+    {
+        "nombre": "Mar\u00eda Garc\u00eda",
+        "identidad": "0801-1990-00002",
+        "codigo": "1002",
+        "edad": 19,
+        "aprobado": 1
+    },
+    {
+        "nombre": "Pedro L\u00f3pez",
+        "identidad": "0801-1990-00003",
+        "codigo": "1003",
+        "edad": 17,
+        "aprobado": 0
+    },
+    {
+        "nombre": "Ana Mart\u00ednez",
+        "identidad": "0801-1990-00004",
+        "codigo": "1004",
+        "edad": 21,
+        "aprobado": 1
+    },
+    {
+        "nombre": "Carlos Rodr\u00edguez",
+        "identidad": "0801-1990-00005",
+        "codigo": "1005",
+        "edad": 16,
+        "aprobado": 0
+    },
+    {
+        "nombre": "Laura S\u00e1nchez",
+        "identidad": "0801-1990-00006",
+        "codigo": "1006",
+        "edad": 22,
+        "aprobado": 1
+    },
+    {
+        "nombre": "Diego Torres",
+        "identidad": "0801-1990-00007",
+        "codigo": "1007",
+        "edad": 18,
+        "aprobado": 1
+    },
+    {
+        "nombre": "Sof\u00eda D\u00edaz",
+        "identidad": "0801-1990-00008",
+        "codigo": "1008",
+        "edad": 15,
+        "aprobado": 0
+    },
+    {
+        "nombre": "Ra\u00fal Ortiz",
+        "identidad": "0801-1990-00009",
+        "codigo": "1009",
+        "edad": 20,
+        "aprobado": 1
+    },
+    {
+        "nombre": "Marta Ruiz",
+        "identidad": "0801-1990-00010",
+        "codigo": "1010",
+        "edad": 19,
+        "aprobado": 1
+    },
+    {
+        "nombre": "diego jimenez",
+        "identidad": "0801-1990-00011",
+        "codigo": "1011",
+        "edad": 50,
+        "aprobado": 1
+    },
+    {
+        "nombre": "diva quevedo",
+        "identidad": "52005743",
+        "codigo": "221972",
+        "edad": 55,
+        "aprobado": 1
+    },
+    {
+        "nombre": "david jimenez",
+        "identidad": "125698369",
+        "codigo": "369568",
+        "edad": 50,
+        "aprobado": 1
+    },
+    {
+        "nombre": "diego jimenez",
+        "identidad": "12345",
+        "codigo": "221646",
+        "edad": 50,
+        "aprobado": 0
+    }
+]
